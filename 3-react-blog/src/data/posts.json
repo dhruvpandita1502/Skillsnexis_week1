@@ -1,0 +1,8 @@
+[
+  {"id":1,"title":"Getting Started with React","category":"Development","date":"2026-11-20","author":"Dhruv","excerpt":"Learn the core ideas behind React, components, props, and state.","readTime":"5 min"},
+  {"id":2,"title":"Designing Better Interfaces","category":"Design","date":"2026-11-18","author":"Aarav","excerpt":"A few principles that help make websites clear, accessible, and pleasant to use.","readTime":"4 min"},
+  {"id":3,"title":"Why I Build Projects","category":"Career","date":"2026-11-15","author":"Dhruv","excerpt":"Projects turn concepts into skills and provide a way to demonstrate what you can do.","readTime":"3 min"},
+  {"id":4,"title":"CSS Grid Made Simple","category":"Development","date":"2026-11-12","author":"Mira","excerpt":"Understand rows, columns, gaps, and responsive layouts with CSS Grid.","readTime":"6 min"},
+  {"id":5,"title":"Finding Inspiration","category":"Design","date":"2026-11-08","author":"Aarav","excerpt":"Collect references, observe patterns, and develop a visual direction for your next project.","readTime":"4 min"},
+  {"id":6,"title":"Preparing for Internships","category":"Career","date":"2026-11-04","author":"Dhruv","excerpt":"Build fundamentals, practice interviews, and make your portfolio reflect your learning.","readTime":"7 min"}
+]
